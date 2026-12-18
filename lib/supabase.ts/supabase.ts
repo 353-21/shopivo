@@ -15,4 +15,4 @@ const publishableKey =
             ? typeof window !== "undefined"
                   ? createBrowserClient(url, publishableKey)
                         : createClient(url, publishableKey)
-                            : null;
+                            : null; 
