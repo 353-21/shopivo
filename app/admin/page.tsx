@@ -6,12 +6,12 @@ import { ArrowLeft } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import type { Order, Profile, Store } from "@/lib/types";
 
-export default function Adm = useRouter();
+export default function Adm  useRouter();
     const [loading, setLoading] = useState(true);
       const [, setAllowed] = useState(false);
         const [profles, setProfiles] = useState<Profile[]>([]);
           const [stores, setStores] = useState<Store[]>([]);
-            const [orers, setOrders] = useState<Order[]>([]);
+            const [odrers, setOrders] = useState<Order[]>([]);
 
               useEffect(() => {
                   async function load() {
