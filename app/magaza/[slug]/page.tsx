@@ -6,7 +6,7 @@ import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { ShoppingBag, X } from "lucide-react";
-import { supabase } from "@/lib/supabase";
+import { supabase } from "../../../lib/supabase";
 import type { Product, Store } from "@/lib/types";
 
 interface CartItem {
